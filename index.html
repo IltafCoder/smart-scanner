@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Smart Scanner</title>
+</head>
+
+<body>
+    <div class="banner">
+        <h1>Smart Scanner</h1>
+    </div>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <button class="tablink active" onclick="openTab('scan', this)">Scan</button>
+        <button class="tablink" onclick="openTab('database', this)">Database</button>
+    </div>
+
+    <!-- Tab Contents -->
+    <div id="scan" class="tabcontent">
+        <h2>Scan Product</h2>
+        <p>Scan your product using the Zebra PDA scanner.</p>
+
+        <!-- Barcode example image -->
+        <div style="text-align:center; margin: 20px 0;">
+            <img src="./images/barcode.jpg" alt="Example Barcode"
+                width="300">
+            <p style="font-size: 0.9rem; color: #555;">Product Barcode</p>
+        </div>
+
+        <!-- Input + Scan Button -->
+        <div style="text-align:center; margin-top: 20px;">
+            <input type="text" id="barcode_input" placeholder="Scan your product here" autofocus
+                style="padding:10px; font-size:1rem; width:250px; border-radius:5px; border:1px solid #ccc;">
+            <button id="scan_btn"
+                style="padding:10px 20px; font-size:1rem; margin-left:10px; border:none; border-radius:5px; background-color:#3498db; color:#fff; cursor:pointer;">
+                Scan
+            </button>
+        </div>
+
+        <!-- Scan Result -->
+        <div id="result"></div>
+    </div>
+
+
+    <div id="database" class="tabcontent" style="display:none;">
+        <h2>Database Tab</h2>
+        <p>Here you can upload and view CSV files.</p>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Banner with vertical gradient */
+.banner {
+    width: 100%;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 3px 0px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(to bottom, #3498db, #1e3c72);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: center; /* center the tabs */
+    background-color: white;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    margin: 20px auto;
+    width: fit-content; /* navbar width fits the buttons */
+}
+
+/* Tab buttons */
+.navbar .tablink {
+    flex: none; /* don't stretch */
+    padding: 12px 30px;
+    margin: 0 10px;
+    cursor: pointer;
+    border: 2px solid #3498db;
+    outline: none;
+    background-color: white;
+    color: #3498db;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Hover effect for buttons */
+.navbar .tablink:hover {
+    background-color: #3498db;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Active tab style */
+.navbar .tablink.active {
+    background-color: #3498db;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}
+
+/* Tab content */
+.tabcontent {
+    padding: 20px;
+    background-color: white;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#result {
+    margin-top: 20px;
+    text-align:center;
+    font-weight:bold;
+    color:#333;
+}
